@@ -16,7 +16,7 @@ Base: Ubuntu 24.04 · JDK 17 · Node 22 · Python 3 · timezone Europe/Moscow.
 | Command  | Tool             | Notes                                            |
 |----------|------------------|--------------------------------------------------|
 | `claude` | Claude Code      | aliased with `--dangerously-skip-permissions`    |
-| `codex`  | OpenAI Codex CLI | aliased with `--dangerously-bypass-approvals-and-sandbox` |
+| `codex`  | OpenAI Codex CLI | bypass alias; truecolor + inline mode so host-terminal selection/copy works |
 | `cursor` | Cursor agent     | aliased with `--yolo` (a.k.a. `cursor-agent`)    |
 | `grok`   | xAI Grok CLI     | aliased with `--permission-mode bypassPermissions`; run `grok login` first |
 

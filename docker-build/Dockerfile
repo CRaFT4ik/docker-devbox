@@ -130,7 +130,7 @@ ZSH_AUTOSUGGEST_STRATEGY=(history)
 
 # agents (bypass approvals — safe here: this container is the isolated sandbox)
 alias claude='claude --dangerously-skip-permissions'
-alias codex='codex --dangerously-bypass-approvals-and-sandbox'
+alias codex='env -u NO_COLOR COLORTERM=truecolor codex --no-alt-screen --dangerously-bypass-approvals-and-sandbox'
 alias cursor='cursor --yolo'
 alias grok='grok --permission-mode bypassPermissions'
 
